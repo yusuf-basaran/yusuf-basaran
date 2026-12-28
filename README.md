@@ -88,6 +88,16 @@ Bilgisayar programcılığı ön lisans mezunu bir web geliştiriciyim. HTML, CS
 </tr>
 </table>
 
+## `istatistiklerim 📊`
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=yusuf-basaran&theme=tokyonight&hide_border=true&locale=tr" alt="GitHub katkı serisi">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=yusuf-basaran&theme=tokyo-night&hide_border=true&area=true&custom_title=Katk%C4%B1%20Grafi%C4%9Fim" width="100%" alt="GitHub katkı grafiği">
+
+</div>
+
 <div align="center">
 
 <img src="https://komarev.com/ghpvc/?username=yusuf-basaran&label=VIEW&color=2c5364&style=flat" alt="Profil görüntülenme sayısı">
